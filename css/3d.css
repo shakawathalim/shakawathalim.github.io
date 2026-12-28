@@ -1,0 +1,12 @@
+#hero-section{position:relative}
+.cube{position:absolute;right:6%;top:18%;width:90px!important;height:90px;padding:0;transform-style:preserve-3d;animation:spin 14s linear infinite;z-index:2}
+.cube i{position:absolute;inset:0;display:grid;place-items:center;font:600 17px Poppins,sans-serif;color:#fff;background:rgba(0,31,153,.78);border:2px solid #f6952e}
+.cube i:nth-child(1){transform:translateZ(45px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(45px)}
+.cube i:nth-child(3){transform:rotateY(90deg) translateZ(45px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(45px)}
+.cube i:nth-child(5){transform:rotateX(90deg) translateZ(45px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(45px)}
+@keyframes spin{to{transform:rotateX(360deg) rotateY(360deg)}}
+.tilt{transition:transform .15s;transform-style:preserve-3d}
+.skill3d{height:100%;background:#fff;border-radius:18px;padding:32px;box-shadow:var(--shadow-soft)}
+.skill3d i{font-size:36px;color:#ef3f32;transform:translateZ(40px);margin-bottom:18px}
+@media(max-width:991px){.cube{display:none}}
+@media(prefers-reduced-motion:reduce){.cube{animation:none}}

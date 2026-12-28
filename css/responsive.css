@@ -1,0 +1,750 @@
+/* =========================================
+   LARGE DEVICE
+   Bootstrap: ≤ 1199px
+========================================= */
+
+@media (max-width: 1199px) {
+
+    /* ===== Navbar ===== */
+
+    nav.navbar {
+        width: calc(100% - 40px);
+    }
+
+    /* ===== Hero Section ===== */
+
+    #hero-section .heroText h1 {
+        font-size: 64px;
+    }
+
+    #hero-section .heroImg img {
+        max-width: 650px;
+    }
+
+}
+
+
+/* =========================================
+   MEDIUM DEVICE (md)
+   Bootstrap: ≤ 991px
+========================================= */
+
+@media (max-width: 991px) {
+
+        .social-sidebar {
+        display: none;
+    }
+
+    /* ===== Header ===== */
+
+    header {
+        top: 15px;
+    }
+
+    /* ===== Navbar ===== */
+
+    nav.navbar {
+
+        width: calc(100% - 24px);
+
+        top: 15px;
+
+        border-radius: 16px;
+    }
+
+    nav .container {
+        align-items: center;
+    }
+
+    nav .navbar-brand img {
+        max-width: 150px;
+    }
+
+    /* ===== Navbar Toggler ===== */
+
+    .navbar-toggler {
+        border: none;
+        padding: 0;
+        box-shadow: none !important;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none !important;
+    }
+
+    /* ===== Collapse Menu ===== */
+
+    .navbar-collapse {
+
+        margin-top: 20px;
+
+        padding: 20px;
+
+        border-radius: 14px;
+
+        background: rgba(255, 255, 255, 0.95);
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    /* ===== Nav Menu ===== */
+
+    .navbar-nav {
+
+        width: 100%;
+
+        gap: 0;
+
+        align-items: flex-start;
+    }
+
+    .navbar-nav .nav-item {
+        width: 100%;
+    }
+
+    .navbar-nav .nav-link {
+
+        width: 100%;
+
+        padding: 12px 0;
+
+        font-size: 16px;
+
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar-nav .nav-item:last-child .nav-link {
+        border-bottom: none;
+    }
+
+    /* ===== CTA ===== */
+
+    .navCTA {
+
+        width: 100%;
+
+        margin-top: 18px;
+    }
+
+    .navCTA .btn {
+        width: 100%;
+    }
+
+    /* ===== Hero Section ===== */
+
+    #hero-section {
+
+        padding: 120px 0 80px;
+
+        text-align: center;
+    }
+
+    #hero-section .heroWrapper {
+        gap: 50px;
+    }
+
+    #hero-section .heroText {
+        order: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #hero-section .heroImg {
+        order: 1;
+    }
+
+    #hero-section .heroText h1 {
+        font-size: 56px;
+    }
+
+    #hero-section .heroText p {
+        margin: 0 auto 35px;
+    }
+
+    #hero-section .hero-social {
+        order: 1;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 420px;
+        margin: 28px auto 0;
+        padding: 20px 22px;
+        border-radius: 18px;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: var(--shadow-card);
+        gap: 16px;
+    }
+
+    #hero-section .hero-social-label {
+        justify-content: center;
+        width: 100%;
+    }
+
+    #hero-section .social-section .social-line {
+        flex: 1;
+        max-width: 80px;
+        background: linear-gradient(90deg, transparent, #d6d6d6, transparent);
+    }
+
+    #hero-section .social-section .social-icons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        width: 100%;
+    }
+
+    #hero-section .social-section .social-icons a {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+        border-radius: 12px;
+    }
+
+    #hero-section .ctaBtn {
+        order: 2;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+
+    #hero-section .ctaBtn .btn {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    #hero-section .heroImg img {
+        max-width: 520px;
+    }
+
+    /* ===== Floating Card ===== */
+
+    #hero-section .floatingCard {
+
+        padding: 16px 20px;
+
+        border-radius: 18px;
+    }
+
+    #hero-section .floatingCard h5 {
+        font-size: 24px;
+    }
+
+    #hero-section .floatingCard span {
+        font-size: 13px;
+    }
+
+    #hero-section .cardOne {
+        top: 22%;
+        left: 10px;
+    }
+
+    #hero-section .cardTwo {
+        bottom: 8%;
+        right: 10px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL DEVICE (sm)
+   Bootstrap: ≤ 767px
+========================================= */
+
+@media (max-width: 767px) {
+
+
+        .social-sidebar {
+        display: none;
+    }
+
+    /* ===== Global Button ===== */
+
+    .btn {
+
+        width: 100%;
+
+        padding: 14px 20px;
+
+        font-size: 14px;
+    }
+
+    /* ===== Navbar ===== */
+
+    nav.navbar {
+        width: calc(100% - 16px);
+    }
+
+    nav .navbar-brand img {
+        max-width: 130px;
+    }
+
+    .navbar-collapse {
+
+        margin-top: 16px;
+
+        padding: 16px;
+
+        border-radius: 12px;
+    }
+
+    /* ===== Nav Link ===== */
+
+    .navbar-nav .nav-link {
+
+        padding: 10px 0;
+
+        font-size: 15px;
+    }
+
+    /* ===== Hero Section ===== */
+
+    #hero-section {
+        padding: 110px 0 60px;
+    }
+
+    #hero-section .heroText h1 {
+        font-size: 42px;
+    }
+
+    #hero-section .heroText p {
+
+        font-size: 16px;
+
+        line-height: 1.8;
+    }
+
+    #hero-section .hero-social {
+        max-width: 100%;
+        padding: 18px 16px;
+        margin-top: 24px;
+        gap: 14px;
+    }
+
+    #hero-section .social-section .social-icons a {
+        width: 42px;
+        height: 42px;
+    }
+
+    #hero-section .ctaBtn {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 18px;
+    }
+
+    #hero-section .ctaBtn .btn + .btn {
+        margin-top: 0;
+    }
+
+    #hero-section .heroImg img {
+        max-width: 320px;
+    }
+
+    /* ===== Floating Card ===== */
+
+    #hero-section .floatingCard {
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+
+        padding: 8px 10px;
+
+        min-width: 78px;
+
+        border-radius: 10px;
+    }
+
+    #hero-section .floatingCard h5 {
+
+        font-size: 15px;
+
+        margin-bottom: 2px;
+    }
+
+    #hero-section .floatingCard span {
+
+        font-size: 9px;
+
+        line-height: 1.2;
+    }
+
+    #hero-section .cardOne {
+
+        top: 20%;
+
+        left: -10px;
+    }
+
+    #hero-section .cardTwo {
+
+        bottom: 6%;
+
+        right: -10px;
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL DEVICE
+   Bootstrap: ≤ 575px
+========================================= */
+
+@media (max-width: 575px) {
+
+    /* ===== Navbar ===== */
+
+    nav.navbar {
+
+        width: calc(100% - 12px);
+
+        border-radius: 14px;
+    }
+
+    nav .navbar-brand img {
+        max-width: 115px;
+    }
+
+    /* ===== Hero Section ===== */
+
+    #hero-section .heroText h1 {
+        font-size: 34px;
+    }
+
+    #hero-section .heroText p {
+        font-size: 15px;
+    }
+
+    #hero-section .hero-social {
+        padding: 16px 14px;
+        margin-top: 20px;
+        border-radius: 16px;
+    }
+
+    #hero-section .social-section .social-text {
+        font-size: 13px;
+    }
+
+    #hero-section .social-section .social-icons {
+        gap: 10px;
+    }
+
+    #hero-section .social-section .social-icons a {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    #hero-section .ctaBtn {
+        gap: 10px;
+        margin-top: 16px;
+    }
+
+    #hero-section .heroTag {
+
+        display: inline-block;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+    }
+
+    #hero-section .heroImg img {
+        max-width: 260px;
+    }
+
+    /* ===== Floating Card ===== */
+
+    #hero-section .floatingCard {
+
+        padding: 6px 8px;
+
+        min-width: 68px;
+
+        border-radius: 8px;
+    }
+
+    #hero-section .floatingCard h5 {
+        font-size: 13px;
+    }
+
+    #hero-section .floatingCard span {
+
+        font-size: 8px;
+
+        line-height: 1.2;
+    }
+
+    #hero-section .cardOne {
+
+        top: 18%;
+
+        left: -5px;
+    }
+
+    #hero-section .cardTwo {
+
+        bottom: 5%;
+
+        right: -5px;
+    }
+
+    /* ===== Content Sections ===== */
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .section-tag {
+        font-size: 12px;
+        padding: 6px 14px;
+    }
+
+    .section-block {
+        padding: 48px 0 64px;
+    }
+
+    #about-me {
+        padding: 48px 0 64px;
+    }
+
+    .about-cv-btn {
+        width: 100%;
+    }
+
+    .stat-card-num {
+        font-size: 24px;
+    }
+
+    .service-card-num {
+        font-size: 32px;
+    }
+
+}
+
+/* =========================================
+   ABOUT ME — RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .section-header {
+        margin-bottom: 40px;
+    }
+
+    #about-me {
+        padding: 80px 0 100px;
+    }
+
+    .section-glow--orange {
+        width: 280px;
+        height: 280px;
+        right: -60px;
+    }
+
+    .section-glow--blue {
+        width: 260px;
+        height: 260px;
+        left: -80px;
+    }
+
+    .about-intro {
+        margin-bottom: 48px;
+    }
+
+    .about-content {
+        text-align: center;
+        padding: 24px 22px;
+    }
+
+    .about-content p {
+        text-align: center;
+    }
+
+    .about-cv-btn {
+        width: auto;
+    }
+
+    .about-image-frame {
+        max-width: 360px;
+    }
+
+    .about-panel {
+        padding: 24px 22px 18px;
+    }
+
+    .about-details-title {
+        text-align: center;
+    }
+
+    .about-details-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    #explore-section,
+    #services-section,
+    #portfolio-section,
+    #blog-section,
+    #faqs-section,
+    #tutorials-section,
+    #contact-section {
+        padding: 70px 0 90px;
+    }
+
+    .faqs-header {
+        text-align: center;
+    }
+
+    .faqs-header .section-desc {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-desc {
+        font-size: 14px;
+    }
+
+    #about-me {
+        padding: 60px 0 80px;
+    }
+
+    .about-header {
+        margin-bottom: 36px;
+    }
+
+    .about-divider {
+        margin-bottom: 40px;
+    }
+
+    .about-details-title {
+        font-size: 20px;
+        margin-bottom: 22px;
+    }
+
+    .about-image-frame {
+        max-width: 300px;
+        padding: 22px 18px 0;
+        border-radius: 20px;
+    }
+
+    .about-image-frame img {
+        max-width: 260px;
+    }
+
+    .about-content {
+        padding: 22px 18px;
+    }
+
+    .about-panel {
+        padding: 22px 18px 16px;
+    }
+
+    .about-panel:hover {
+        transform: none;
+    }
+
+    .timeline-item h4 {
+        font-size: 15px;
+    }
+
+    #explore-section,
+    #services-section,
+    #portfolio-section,
+    #blog-section,
+    #faqs-section,
+    #tutorials-section {
+        padding: 56px 0 72px;
+    }
+
+    #contact-section {
+        padding-bottom: 80px;
+    }
+
+    .stat-card-num {
+        font-size: 26px;
+    }
+
+    .portfolio-card-visual {
+        height: 170px;
+    }
+
+    .contact-info-panel,
+    .contact-form {
+        padding: 24px 20px;
+    }
+
+}
+
+/* =========================================
+   FOOTER & NEW COMPONENTS - RESPONSIVE
+========================================= */
+@media (max-width: 991px) {
+    .site-footer {
+        padding: 60px 0 30px;
+        text-align: center;
+    }
+    
+    .footer-logo img {
+        margin: 0 auto 20px;
+    }
+    
+    .footer-social {
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+    
+    .footer-title {
+        margin-bottom: 20px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .site-footer {
+        padding: 50px 0 30px;
+    }
+    
+    .footer-links {
+        margin-bottom: 30px;
+    }
+    
+    .footer-newsletter {
+        max-width: 100%;
+    }
+}
