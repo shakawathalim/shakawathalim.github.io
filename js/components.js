@@ -175,7 +175,7 @@
 
           <!-- Brand Column -->
           <div class="col-lg-4">
-            <a href="${ROOT}index.html" class="footer-logo">
+            <a href="index.html#hero-section" class="footer-logo">
               <img src="${logo}" alt="Muhammad Shakawat" />
             </a>
             <p class="footer-desc">
@@ -194,10 +194,10 @@
           <div class="col-lg-2 col-md-4 col-6">
             <h4 class="footer-title">Quick Links</h4>
             <ul class="footer-links">
-              <li><a href="${ROOT}index.html">Home</a></li>
-              <li><a href="${ROOT}about.html">About Me</a></li>
-              <li><a href="${ROOT}services.html">Services</a></li>
-              <li><a href="${ROOT}contact.html">Contact</a></li>
+              <li><a href="index.html#hero-section">Home</a></li>
+              <li><a href="index.html#about-me">About Me</a></li>
+              <li><a href="index.html#services-section">Services</a></li>
+              <li><a href="index.html#contact-section">Contact</a></li>
             </ul>
           </div>
 
