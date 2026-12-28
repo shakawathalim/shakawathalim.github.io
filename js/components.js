@@ -52,7 +52,7 @@
     <header>
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a class="navbar-brand" href="index.html">
+          <a class="navbar-brand" href="index.html#hero-section">
             <img src="${base}" alt="Muhammad Shakawat" />
           </a>
 
@@ -72,7 +72,7 @@
             <ul class="navbar-nav m-auto mb-2 mb-lg-0">
 
               <li class="nav-item">
-                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="index.html#hero-section">Home</a>
               </li>
 
               <li class="nav-item">
